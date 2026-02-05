@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Text to Speech Personas",
+    "slug": "text-to-speech-personas",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["android"],
+    "sdkVersion": "50.0.0",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.example.texttospeechpersonas"
+    },
+    "extra": {
+      "azureSpeechKey": "YOUR_AZURE_SPEECH_KEY",
+      "azureSpeechRegion": "YOUR_AZURE_REGION"
+    }
+  }
+}
